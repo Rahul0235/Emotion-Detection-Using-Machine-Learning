@@ -1,0 +1,8 @@
+tensorflow
+numpy 
+keras
+pandas
+tqdm
+jupyter
+notebook
+opencv-contrib-python
